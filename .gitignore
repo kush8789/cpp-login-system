@@ -1,0 +1,15 @@
+# Ignore build directory and executables
+build/
+*.exe
+*.out
+*.o
+*.obj
+
+# Ignore user data
+data/
+
+# Ignore system and editor-specific files
+.DS_Store
+.vscode/
+*.log
+*.tmp
